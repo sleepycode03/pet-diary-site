@@ -28,10 +28,10 @@ export default class WeightChart extends PureComponent {
         > 
           <CartesianGrid strokeDasharray="3 3" />
           <XAxis dataKey="name" />
-          <YAxis />
+          <YAxis domain={['auto', 'auto']} />
           <Tooltip />
           <Legend />
-          <Line type="monotone" dataKey="weight" stroke="#8884d8" activeDot={{ r: 5 }} />
+          <Line type="monotone" dataKey="weight" stroke="#8884d8" activeDot={{ r: 5 }} isAnimationActive={false} />
         </LineChart>
       </ResponsiveContainer>
     );
