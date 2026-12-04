@@ -41,3 +41,9 @@ src/
 npm install
 npm start
 ```
+
+## 실행 화면
+
+| 메인 일지 목록 | 일지 작성 |
+| :---: | :---: |
+| ![메인 일지 목록](screenshots/home.png) | ![일지 작성](screenshots/create.png) |
