@@ -44,6 +44,6 @@ npm start
 
 ## 실행 화면
 
-| 메인 일지 목록 | 일지 작성 |
-| :---: | :---: |
-| ![메인 일지 목록](screenshots/home.png) | ![일지 작성](screenshots/create.png) |
+| 메인 일지 목록 | 일지 작성 | 프로필 및 체중 그래프 |
+| :---: | :---: | :---: |
+| ![메인 일지 목록](screenshots/home.png) | ![일지 작성](screenshots/create.png) | ![프로필 및 체중 그래프](screenshots/chart.png) |
