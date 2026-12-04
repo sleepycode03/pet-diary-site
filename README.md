@@ -9,7 +9,7 @@
 ![Recharts](https://img.shields.io/badge/Charts-Recharts-8884D8?style=flat-square)
 
 
-<p><strong>📅 최초 개발: <code>2023.12.19</code></strong></p>
+<p><strong>📅 <code>2023.12.19</code></strong></p>
 
 </div>
 
