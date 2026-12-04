@@ -44,28 +44,28 @@ var DBControler = {
         var temporaryData = [
             {
                 id: 1,
-                content: "먹고 있던 간식을 뺏었더니 개빡쳤다.",
+                content: "간식을 조금 늦게 줬더니 토라진 표정을 짓고 있다.",
                 weight: 7500,
                 date: "2023-01-07",
                 thumbnail: BlobData[0],
             },
             {
                 id: 2,
-                content: "헬창",
+                content: "오늘도 산책과 운동을 마치고 씩씩하게 쉬는 중이다.",
                 weight: 30000,
                 date: "2023-01-08",
                 thumbnail: BlobData[1],
             },
             {
                 id: 3,
-                content: "요즘따라 우리집 강아지가 날 한심하게 쳐다본다.",
+                content: "창밖을 구경하다가 이름을 부르니 빤히 쳐다본다.",
                 weight: 15000,
                 date: "2023-01-10",
                 thumbnail: BlobData[2],
             },
             {
                 id: 4,
-                content: "...",
+                content: "화분 옆에서 장난치다가 흙을 쏟아놓고 깜짝 놀랐다.",
                 weight: 8000,
                 date: "2023-01-12",
                 thumbnail: BlobData[3],
