@@ -1,4 +1,4 @@
-import BlobData from "./ImageBlobData";
+﻿import BlobData from "./ImageBlobData";
 
 var DBControler = {
     idxedDB: window.indexedDB,
@@ -45,41 +45,51 @@ var DBControler = {
             {
                 id: 1,
                 content: "간식을 조금 늦게 줬더니 토라진 표정을 짓고 있다.",
-                weight: 7500,
+                weight: 6800,
                 date: "2023-01-07",
                 thumbnail: BlobData[0],
             },
             {
                 id: 2,
                 content: "오늘도 산책과 운동을 마치고 씩씩하게 쉬는 중이다.",
-                weight: 30000,
+                weight: 7050,
                 date: "2023-01-08",
                 thumbnail: BlobData[1],
             },
             {
                 id: 3,
                 content: "창밖을 구경하다가 이름을 부르니 빤히 쳐다본다.",
-                weight: 15000,
+                weight: 7250,
                 date: "2023-01-10",
                 thumbnail: BlobData[2],
             },
             {
                 id: 4,
                 content: "화분 옆에서 장난치다가 흙을 쏟아놓고 깜짝 놀랐다.",
-                weight: 8000,
+                weight: 7500,
                 date: "2023-01-12",
                 thumbnail: BlobData[3],
             },
             {
                 id: 5,
-                content: `레서판다(영어: red panda, 학명: Ailurus fulgens)는 몸길이 45 ~65 cm 꼬리길이 30 ~50 cm 가량의 포유동물이다. '레서팬더'라고도 불리며, 영어표기명은 레드판다(red panda)이다. 중국,미얀마, 부탄, 네팔, 인도에 걸쳐 서식하고 있다. 한국에서는 자생하지는 않으나 동물원에 4마리가 존재한다.
-
-                레서판다의 분류는 확실하지 않은데, 예전엔 아메리카너구리과로 분류되었으나, 연구결과 독립적인 레서판다과로 분류되며, 곰과동물보다는 오히려 족제비나 스컹크에 더 가깝다. 레서판다는 일반적으로 ‘판다’로 불리는 자이언트판다보다 더 먼저 ‘판다’라는 이름이 붙었는데, 이는 네팔 사람들의 말에서 온 것으로, 그 유래는 분명하지 않지만 '대나무잎을 먹는 녀석'이라는 뜻의 'ponya'에서 왔을 것이라는 설이 있다.
-                
-                레서판다는 야행성이다. 자이언트판다처럼 대나무 잎을 먹는데, 식육목의 소화 기관은 채식을 소화하기 어렵게 되어 있으므로 대나무를 많이 먹어야 한다. 과일, 뿌리, 도토리, 이끼 등도 먹으며, 가끔 새, 알, 작은 설치류, 곤충도 먹는 것으로 알려져 있다. 레서판다는 멸종 위기종이다. 암컷과 수컷이 털 빛깔과 크기가 비슷하다. 앞다리가 안쪽으로 굽으며 발바닥은 편평해서 걸을 때 전면이 바닥에 닿는다. 레서판다의 천적은 눈표범과 담비다.`,
-                weight: 1,
-                date: "2023-01-13",
+                content: "새로운 사료로 바꾼 뒤 밥그릇을 깨끗하게 비웠다.",
+                weight: 7700,
+                date: "2023-01-15",
                 thumbnail: BlobData[4],
+            },
+            {
+                id: 6,
+                content: "오후에 햇볕이 잘 드는 거실에서 한참 낮잠을 잤다.",
+                weight: 7950,
+                date: "2023-01-18",
+                thumbnail: BlobData[0],
+            },
+            {
+                id: 7,
+                content: "병원 정기 검진에서 건강 상태가 양호하다는 이야기를 들었다.",
+                weight: 8200,
+                date: "2023-01-21",
+                thumbnail: BlobData[2],
             },
         ]
 
@@ -358,3 +368,4 @@ var DBControler = {
 };
 
 export default DBControler;
+
