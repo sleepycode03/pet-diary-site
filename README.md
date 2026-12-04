@@ -8,6 +8,9 @@
 ![IndexedDB](https://img.shields.io/badge/Storage-IndexedDB-2563EB?style=flat-square)
 ![Recharts](https://img.shields.io/badge/Charts-Recharts-8884D8?style=flat-square)
 
+
+<sub>최초 개발: 2023.12.19</sub>
+
 </div>
 
 ---
