@@ -1,9 +1,9 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+﻿import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import React, {useState} from 'react';
 import WeightChart from './WeightChart';
 import "./UserInforPop.css";
 
-function UserInforPop({close_pop ,user}) {
+function UserInforPop({close_pop ,user, post}) {
   return (
     <div className="UserInforPop">
       <div className="user-infor-popup-content">
@@ -22,7 +22,7 @@ function UserInforPop({close_pop ,user}) {
             </tr>
           </tbody></table>
         <h4>&lt; 최근 30일간의 몸무게 변화 &gt;</h4>
-        <div className="weight-chart"><WeightChart/></div>
+        <div className="weight-chart"><WeightChart post={post}/></div>
         <div className="close-btn" onClick={close_pop}>
           <span className="pop_bt" style={{fontSize: '13pt'}}>닫 기</span>
         </div>
